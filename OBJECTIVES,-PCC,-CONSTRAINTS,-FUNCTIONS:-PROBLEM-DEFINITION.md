@@ -9,7 +9,7 @@
 |6|How many colors and shapes should it sort?|
 |7|What are your views on safety?|
 |8|What should be size of the machine?|
-|9| |
+|9|Should the sorting machine to be easy to use?|
 |10| |
 ## Requirement analysis
 |A.No|Answers|O|C|F|
@@ -22,7 +22,7 @@
 |6|It should sort minimum three colors and three shapes| | | |
 |7| | | | | |
 |8| | | | | |
-|9| | | | | |
+|9|Yes. It should be user friendly. | | | | |
 |10| | | | | |
 ## Survey and customer reaction
 |Observations from survey|Requirements|
