@@ -1,3 +1,7 @@
+## Need Statement:"Rubber Sorting Machine"
+## Designers: Manali,Karthik,Kushal,Lata
+## Clients: Mr.Sanjeev Kavale
+
 # Questions asked to clients
 |Q.No|Questions|
 |---|---------|
