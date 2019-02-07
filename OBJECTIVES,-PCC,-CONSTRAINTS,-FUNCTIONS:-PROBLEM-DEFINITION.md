@@ -18,7 +18,7 @@
 ## Requirement analysis
 |A.No|Answers|O|C|F|
 |-|-|-|-|-|
-|1|It should sort the color and shape of the objects.|*| | |
+|1|It should sort the color and shape of rubbers.|*| | |
 |2|Yes, machine should be portable.| | | |
 |3|It should sort 30 objects per minute.| | | |
 |4|The machine should sort both the color and the shape| | | |
