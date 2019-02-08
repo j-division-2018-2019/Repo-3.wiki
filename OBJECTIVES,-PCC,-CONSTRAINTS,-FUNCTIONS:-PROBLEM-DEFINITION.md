@@ -65,7 +65,7 @@
 ## List of functions
 |Sl.No|Functions|
 |-|-|
-|1|Machine should sort 30 objects per minute.|
+|1|Machine should sort 30 rubbers per minute.|
 |2|Machine should sort both colors and shape.|
 |3|Machine should give notifications to indicate sorting.|
 ## Problem definition version 1.1
