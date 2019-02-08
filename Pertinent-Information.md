@@ -47,3 +47,5 @@ Link: https://www.researchgate.net/publication/294878316_Automatic_Color_Sorting
 
 3.link: https://nevonprojects.com/plc-based-product-sorting-machine/
 
+5.link: https://www.electromaker.io/project/view/arduino-based-coin-sorting-and-counting-machine
+
