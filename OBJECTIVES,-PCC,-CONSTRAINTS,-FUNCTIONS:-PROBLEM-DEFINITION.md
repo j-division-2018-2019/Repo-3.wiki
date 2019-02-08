@@ -8,7 +8,7 @@
 |1|What do you want the machine to do?|objective|
 |2|Do you want the machine to be portable?|objective|
 |3|What are your views on safety?|objective|
-|4|Should the sorting machine to user friendly?|objective|
+|4|Should the sorting machine be user friendly?|objective|
 |5|What must be the maximum cost of the machine?|constraint|
 |6|How many colors and shapes should it sort?|constraint|
 |7|Do you want to be notified when the machine has stopped working?|constraint|
