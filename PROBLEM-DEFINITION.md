@@ -7,7 +7,7 @@
 |---|---------|---------|
 |1|What do you want the machine to do?|objective|
 |2|Do you want the machine to be portable?|objective|
-|3|Should the machine sort manually or automatically??|objective|
+|3|Should the machine sort manually or automatically?|objective|
 |4|Should the sorting machine be user friendly?|objective|
 |5|What must be the maximum cost of the machine?|constraint|
 |6|How many colors and shapes should it sort?|constraint|
@@ -42,40 +42,39 @@
 ## List of objectives
 |Sl.No|Objectives|
 |-|-|
-|1|Safety|
+|1|Automatic|
 |2|Portability|
 |3|Efficiency|
 |4|User friendly|
 ## Pair-wise comparison chart
 |Goals|Safety|Portability|Efficiency|User friendly|Score|
 |-|-|-|-|-|-|
-|Safety|*** |1 |0 |0 | 1|
-|Portability|0 |***|0 |0 | 0|
+|Automatic|*** |1 |0 |0 | 1|
+|User friendly|0 |***|0 |0 | 0|
 |Efficiency|1 |1 |*** |1 |3| 
-|User friendly|1 |1 |0 |***| 2|
+|Portability|1 |1 |0 |***| 2|
 ## Prioritized Objective List
 |Sl.No|Objective|
 |-|-|
 |1|Efficiency|
-|2|User friendly|
-|3|Safety|
-|4|Portability|
+|2|Portability|
+|3|Automatic|
+|4|User friendly|
 ## List of constraints
 |Sl.No|Constraints|
 |-|-|
 |1|The cost of product should not exceed Rs.4,000.|
 |2|It should sort minimum three colors and three shapes.|
-|3|Weight of the machine should not exceed 10 kg.|
+|3|Weight of the machine should not exceed 3 kg|
 ## List of functions
 |Sl.No|Functions|
 |-|-|
-|1|Machine should sort 30 rubbers per minute.|
+|1|Machine should sort 30 erasers per minute.|
 |2|Machine should sort both colors and shape.|
-|3|Machine should give notifications to indicate sorting.|
+|3|Machine should give notification when machine stops sorting.|
 ## Problem definition version 1.1
-Design an efficient sorting machine which is user friendly. It should be safe and portable too.
+Design an efficient sorting machine which is portable to use. It should sort objects automatically and machine should be user friendly.
 ## Problem Definition version 1.2
-Design an efficient sorting machine which is user friendly. It should be safe and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg.
+Design an efficient sorting machine which is portable to use. It should sort objects automatically and machine should be user friendly. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 3 kg.
 ## Problem definition version 1.3
-Design an efficient sorting machine which is user friendly. It should be safe and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg. The sorting machine should sort 30 rubbers per minute and should sort both colors and shape.
-The machine should give notification to indicate sorting.
+Design an efficient sorting machine which is portable to use. It should sort objects automatically and machine should be user friendly. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 3 kg. The sorting machine should sort 30 erasers per minute and should sort both colors and shape. The machine should give notification when sorting has finished.
