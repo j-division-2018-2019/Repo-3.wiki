@@ -38,4 +38,12 @@ Color Based Object Sorting has a wide usage in fruit sorting as well as candy so
 This Arduino powered machine separates coins of different dominations and then tallies up their total value. This is shown on an 8 digit 7 segment display. Reflected infrared sensors (TCRT5000s) are used to detect the coins.
 This machine is designed to sort coins based on their physical size and then count them up to calculate their total value as it's sorting them.
 
+### References
+1.International Journal of Research and Innovations in Science and Technology
+Volume 2 : Issue 2 : 2015 published by Kunhimohammed C. K, Muhammed Saifudeen K. K, Sahna S, Gokul M. S and Shaeez Usman Abdulla
+Link: https://www.researchgate.net/publication/294878316_Automatic_Color_Sorting_Machine_Using_TCS230_Color_Sensor_And_PIC_Microcontroller
+
+2.link:  https://howtomechatronics.com/projects/arduino-color-sorter-project/
+
+3.link: https://nevonprojects.com/plc-based-product-sorting-machine/
 
