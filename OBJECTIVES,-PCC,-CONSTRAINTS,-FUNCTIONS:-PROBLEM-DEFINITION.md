@@ -11,8 +11,8 @@
 |4|Will the machine sort on the basis of color or shape?|functions|
 |5|What must be the maximum cost of the machine?|constraints|
 |6|How many colors and shapes should it sort?|constraints|
-|7|What are your views on safety?|
-|8|What should be size of the machine?|
+|7|What are your views on safety?|objective|
+|8|What should be size of the machine?|constraints|
 |9|Should the sorting machine to be easy to use?|objective|
 |10|What should be weight of the machine? |constraints|
 ## Requirement analysis
