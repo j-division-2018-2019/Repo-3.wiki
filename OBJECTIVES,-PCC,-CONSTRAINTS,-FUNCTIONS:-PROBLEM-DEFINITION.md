@@ -13,7 +13,7 @@
 |6|How many colors and shapes should it sort?|constraint|
 |7|Do you want to be notified when the machine has stopped working?|constraint|
 |8|Any safety features needed?|function|
-|9|How many objects should it sort per minute?|function|
+|9|How many rubbers should it sort per minute?|function|
 ## Requirement analysis
 |A.No|Answers|O|C|F|
 |-|-|-|-|-|
