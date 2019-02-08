@@ -24,9 +24,9 @@
 |5|It should cost approximately Rs.4,000| |* | |
 |6|It should sort minimum three colors and three shapes| |* | |
 |7| | | *| | |
-|8| | | | | |
-|9|Yes. It should be user friendly. | *| | | 
-|10|It should sort 30 rubbers per minute | |* | | 
+|8|Yes.It should be user friendly. | | | *| |
+|9|It should sort 30 rubbers per minute | | |* | 
+ 
 ## Survey and customer reaction
 |Observations from survey|Requirements|
 |-|-|
