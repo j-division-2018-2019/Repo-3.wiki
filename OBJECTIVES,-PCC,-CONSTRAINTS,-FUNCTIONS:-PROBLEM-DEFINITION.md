@@ -21,7 +21,7 @@
 |2|Yes, machine should be portable.|* | | |
 |3||* | | |
 |4|Yes| *| | |
-|5|It should cost approximately Rs.4,000| |* | |
+|5|It should not cost above Rs.4,000| |* | |
 |6|It should sort minimum three colors and three shapes| |* | |
 |7| | | *| | |
 |8|Yes.It should be user friendly. | | | *| |
