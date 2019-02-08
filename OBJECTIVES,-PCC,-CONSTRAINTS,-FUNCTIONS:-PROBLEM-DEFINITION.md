@@ -8,25 +8,25 @@
 |1|What do you want the machine to do?|objective|
 |2|Do you want the machine to be portable?|objective|
 |3|What are your views on safety?|objective|
-|4|Should the sorting machine to be easy/safe to use?|objective|
+|4|Should the sorting machine to user friendly?|objective|
 |5|What must be the maximum cost of the machine?|constraint|
 |6|How many colors and shapes should it sort?|constraint|
 |7|Do you want to be notified when the machine has stopped working?|constraint|
-|9|Any safety features needed?|function|
-|10|How many objects should it sort per minute?|function|
+|8|Any safety features needed?|function|
+|9|How many objects should it sort per minute?|function|
 ## Requirement analysis
 |A.No|Answers|O|C|F|
 |-|-|-|-|-|
 |1|It should sort the color and shape of rubbers.|*| | |
 |2|Yes, machine should be portable.|* | | |
-|3|It should sort 30 objects per minute.| | |* |
-|4|The machine should sort both the color and the shape| | | *|
+|3||* | | |
+|4|Yes| *| | |
 |5|It should cost approximately Rs.4,000| |* | |
 |6|It should sort minimum three colors and three shapes| |* | |
-|7| | | | | |
+|7| | | *| | |
 |8| | | | | |
 |9|Yes. It should be user friendly. | *| | | 
-|10|Weight of the machine should not cross 10 kg. | |* | | 
+|10|It should sort 30 rubbers per minute | |* | | 
 ## Survey and customer reaction
 |Observations from survey|Requirements|
 |-|-|
