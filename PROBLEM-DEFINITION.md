@@ -7,8 +7,8 @@
 |---|---------|---------|
 |1|What do you want the machine to do?|objective|
 |2|Do you want the machine to be portable?|objective|
-|3|Should the machine sort manually or automatically?|objective|
-|4|Should the sorting machine be user friendly?|objective|
+|3|How should the machine look?|objective|
+|4|Should the machine be rugged in nature?|objective|
 |5|What must be the maximum cost of the machine?|constraint|
 |6|How many colors and shapes should it sort?|constraint|
 |7|What should be the minimum weight of the object to be sorted|constraint|
@@ -21,7 +21,7 @@
 |-|-|-|-|-|
 |1|It should sort the color and shape of Erasers.|*| | |
 |2|Yes machine should be portable.|* | | |
-|3|Automatic|* | | |
+|3|As pleasing as possible|* | | |
 |4|Yes| *| | |
 |5|It should not cost above Rs.4,000| |* | |
 |6|It should sort minimum three colors and three shapes| |* | |
