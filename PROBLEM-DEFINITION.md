@@ -42,15 +42,15 @@
 ## List of objectives
 |Sl.No|Objectives|
 |-|-|
-|1|Automatic|
+|1|Aesthetic|
 |2|Portability|
 |3|Efficiency|
-|4|User friendly|
+|4|Rugged|
 ## Pair-wise comparison chart
 |Goals|Safety|Portability|Efficiency|User friendly|Score|
 |-|-|-|-|-|-|
-|Automatic|*** |1 |0 |0 | 1|
-|User friendly|0 |***|0 |0 | 0|
+|Aesthetic|*** |1 |0 |0 | 1|
+|Rugged|0 |***|0 |0 | 0|
 |Efficiency|1 |1 |*** |1 |3| 
 |Portability|1 |1 |0 |***| 2|
 ## Prioritized Objective List
@@ -58,8 +58,8 @@
 |-|-|
 |1|Efficiency|
 |2|Portability|
-|3|Automatic|
-|4|User friendly|
+|3|Aesthetic|
+|4|Rugged|
 ## List of constraints
 |Sl.No|Constraints|
 |-|-|
@@ -73,8 +73,8 @@
 |2|Machine should sort both colors and shape.|
 |3|Machine should give notification when machine stops sorting.|
 ## Problem definition version 1.1
-Design an efficient sorting machine which is portable to use. It should sort objects automatically and machine should be user friendly.
+Design an efficient sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature.
 ## Problem Definition version 1.2
-Design an efficient sorting machine which is portable to use. It should sort objects automatically and machine should be user friendly. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 3 kg.
+Design an efficient sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 3 kg.
 ## Problem definition version 1.3
-Design an efficient sorting machine which is portable to use. It should sort objects automatically and machine should be user friendly. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 3 kg. The sorting machine should sort 30 erasers per minute and should sort both colors and shape. The machine should give notification when sorting has finished.
+Design an efficient sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 3 kg. The sorting machine should sort 30 erasers per minute and should sort both colors and shape. The machine should give notification when sorting has finished.
