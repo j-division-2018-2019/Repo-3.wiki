@@ -3,18 +3,18 @@
 ## Clients: Mr.Sanjeev Kavale
 
 # Questions asked to clients
-|Q.No|Questions|
-|---|---------|
-|1|What do you want the machine to do?|
-|2|Do you want the machine to be portable?|
-|3|How many objects should it sort per minute?|
-|4|Will the machine sort on the basis of color or shape?|
-|5|What must be the maximum cost of the machine?|
-|6|How many colors and shapes should it sort?|
+|Q.No|Questions|category|
+|---|---------|---------|
+|1|What do you want the machine to do?|objective|
+|2|Do you want the machine to be portable?|objective|
+|3|How many objects should it sort per minute?|functions|
+|4|Will the machine sort on the basis of color or shape?|functions|
+|5|What must be the maximum cost of the machine?|constraints|
+|6|How many colors and shapes should it sort?|constraints|
 |7|What are your views on safety?|
 |8|What should be size of the machine?|
-|9|Should the sorting machine to be easy to use?|
-|10|What should be weight of the machine? |
+|9|Should the sorting machine to be easy to use?|objective|
+|10|What should be weight of the machine? |constraints|
 ## Requirement analysis
 |A.No|Answers|O|C|F|
 |-|-|-|-|-|
