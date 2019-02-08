@@ -1,4 +1,4 @@
-## Need Statement:"Rubber Sorting Machine"
+## Need Statement:"Eraser Sorting Machine"
 ## Designers: Manali,Kartik,Kushal,Lata
 ## Clients: Mr.Sanjeev Kavale
 
@@ -13,11 +13,11 @@
 |6|How many colors and shapes should it sort?|constraint|
 |7|Do you want to be notified when the machine has stopped working?|constraint|
 |8|Any safety features needed?|function|
-|9|How many rubbers should it sort per minute?|function|
+|9|How many Erasers should it sort per minute?|function|
 ## Requirement analysis
 |A.No|Answers|O|C|F|
 |-|-|-|-|-|
-|1|It should sort the color and shape of rubbers.|*| | |
+|1|It should sort the color and shape of Erasers.|*| | |
 |2|Yes, machine should be portable.|* | | |
 |3||* | | |
 |4|Yes| *| | |
@@ -25,7 +25,7 @@
 |6|It should sort minimum three colors and three shapes| |* | |
 |7| | | *| | |
 |8|Yes.It should be user friendly. | | | *| |
-|9|It should sort 30 rubbers per minute | | |* | 
+|9|It should sort 30 Erasers per minute | | |* | 
  
 ## Survey and customer reaction
 |Observations from survey|Requirements|
