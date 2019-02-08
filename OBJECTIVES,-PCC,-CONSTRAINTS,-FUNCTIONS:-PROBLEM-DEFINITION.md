@@ -35,7 +35,7 @@
 |2.Based on cost of the machine|Cost of the machine should not cross Rs.4,000|
 |3.Based on number of colors and shapes to be sorted|It should sort three colors and three shapes|
 |4.Based on the nature of the machine|The machine should be user friendly|
-|5.| |
+|5.Based on its weight and size|The machine should be poratble|
 ## List of objectives
 |Sl.No|Objectives|
 |-|-|
