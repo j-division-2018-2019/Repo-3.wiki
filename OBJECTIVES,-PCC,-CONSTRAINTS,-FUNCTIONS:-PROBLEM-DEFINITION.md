@@ -73,5 +73,5 @@ Design an efficient sorting machine which is user friendly. It should be safe an
 ## Problem Definition version 1.2
 Design an efficient sorting machine which is user friendly. It should be safe and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg.
 ## Problem definition version 1.3
-Design an efficient sorting machine which is user friendly. It should be safe and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg. The sorting machine should sort 30 objects per minute and should sort both colors and shape.
+Design an efficient sorting machine which is user friendly. It should be safe and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg. The sorting machine should sort 30 rubbers per minute and should sort both colors and shape.
 The machine should give notification to indicate sorting.
