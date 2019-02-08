@@ -69,10 +69,10 @@
 |1|Machine should sort 30 objects per minute.|
 |2|Machine should sort both colors and shape.|
 |3|Machine should give notifications to indicate sorting.|
-## 1.1 Problem definition
+## Problem definition version 1.1
 Design an efficient sorting machine which is user friendly. It should be safety and portable too.
-## 1.2 Problem Definition
+## Problem Definition version 1.2
 Design an efficient sorting machine which is user friendly. It should be safety and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg.
-## 1.3 Problem definition
+## Problem definition version 1.3
 Design an efficient sorting machine which is user friendly. It should be safety and portable too. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum three colors and three shapes and weight of the machine should not exceed 10 kg. The sorting machine should sort 30 objects per minute and should sort both colors and shape.
 The machine should give notification to indicate sorting.
