@@ -7,14 +7,14 @@
 |---|---------|---------|
 |1|What do you want the machine to do?|objective|
 |2|Do you want the machine to be portable?|objective|
-|3|How many objects should it sort per minute?|functions|
-|4|Will the machine sort on the basis of color or shape?|functions|
-|5|What must be the maximum cost of the machine?|constraints|
-|6|How many colors and shapes should it sort?|constraints|
+|3|How many objects should it sort per minute?|function|
+|4|Will the machine sort on the basis of color or shape?|function|
+|5|What must be the maximum cost of the machine?|constraint|
+|6|How many colors and shapes should it sort?|constraint|
 |7|What are your views on safety?|objective|
-|8|What should be size of the machine?|constraints|
+|8|What should be size of the machine?|constraint|
 |9|Should the sorting machine to be easy to use?|objective|
-|10|What should be weight of the machine? |constraints|
+|10|What should be weight of the machine? |constraint|
 ## Requirement analysis
 |A.No|Answers|O|C|F|
 |-|-|-|-|-|
