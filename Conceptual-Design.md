@@ -1,4 +1,5 @@
 # Conceptual Design
+## 
 ## Main Functions of a System
 ### 1. Loading: to accept and store the object before sorting.
 ### 2. Controlling unit: the process of sensing and sorting of color and shape controlled by power.
@@ -26,4 +27,11 @@
  |12| |Collect the sorted objects in diffderent container|
  |13| |Notify when the sorting is completed|
  |14|collect the container| |
- 
+
+## Morphological Chart:
+|SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|-|-|-|-|-|-|
+|1|Sense color and shape of objects|Automatic sensing by programming|Control through touch screen|Commanding through voice recorder|using sensors|
+|2|Sort Shapes|Robotic Arm|Piston|Clips|Mechanical push|
+|3|Notify|Light|Sound|Stop Sorting|LCD display|
+|4|Dispenser|Mechanical push|Gate|Slider|Compaerments|
