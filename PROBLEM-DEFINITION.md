@@ -31,14 +31,6 @@
 |10|Yes.| | |* | 
 |11|It should sort 30 erasers per minute.| | | *|
  
-## Survey and customer reaction
-|Observations from survey|Requirements|
-|-|-|
-|1.Based on the type of objects to be sorted|Solids with different colors and shapes|
-|2.Based on cost of the machine|Cost of the machine should not cross Rs.4,000|
-|3.Based on number of colors and shapes to be sorted|It should sort three colors and three shapes|
-|4.Based on the nature of the machine|The machine should be user friendly|
-|5.Based on its weight and size|The machine should be portable|
 ## List of objectives
 |Sl.No|Objectives|
 |-|-|
