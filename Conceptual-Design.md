@@ -36,6 +36,11 @@
  |13| |Notify when the sorting is completed|
  |14|collect the container| |
 
+## Functional Tree
+![](https://user-images.githubusercontent.com/47131311/52987213-3f78f400-3420-11e9-84cf-c17201d58c67.png)
+## Glass Box
+![](https://user-images.githubusercontent.com/47131311/52987563-97642a80-3421-11e9-9f6d-702abc6e986c.png)
+
 ## Morphological Chart:
 |SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|-|
@@ -43,9 +48,4 @@
 |2|Sort Shapes|Robotic Arm|Piston|Clips|Mechanical push|
 |3|Notify|Light|Sound|Stop Sorting|LCD display|
 |4|Dispenser|Mechanical push|Gate|Slider|Compaerments|
-
-## Functional Tree
-![](https://user-images.githubusercontent.com/47131311/52987213-3f78f400-3420-11e9-84cf-c17201d58c67.png)
-## Glass Box
-![](https://user-images.githubusercontent.com/47131311/52987563-97642a80-3421-11e9-9f6d-702abc6e986c.png)
 
