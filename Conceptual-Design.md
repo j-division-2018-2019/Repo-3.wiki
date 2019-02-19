@@ -39,3 +39,5 @@
 |4|Dispenser|Mechanical push|Gate|Slider|Compaerments|
 
 ## Functional Tree
+![](https://user-images.githubusercontent.com/47131311/52987213-3f78f400-3420-11e9-84cf-c17201d58c67.png)
+
