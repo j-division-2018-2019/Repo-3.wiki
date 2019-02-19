@@ -40,4 +40,6 @@
 
 ## Functional Tree
 ![](https://user-images.githubusercontent.com/47131311/52987213-3f78f400-3420-11e9-84cf-c17201d58c67.png)
+## Glass Box
+![](https://user-images.githubusercontent.com/47131311/52987563-97642a80-3421-11e9-9f6d-702abc6e986c.png)
 
