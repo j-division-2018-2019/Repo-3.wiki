@@ -1,6 +1,12 @@
 # Conceptual Design
 # Black Box Representation:
 |SL.No|INPUT|OUTPUT|
+|-|-|-|
+|1|Electrical Energy|Sound Energy|
+| | |Light Energy
+|2|Erasers|Sorted erasers|
+|3|Code and data|Notification(Buzzer)|
+| | |Count|
 ## ![Black Box Representation](https://user-images.githubusercontent.com/47112805/52986414-8addd300-341d-11e9-9ce0-ba0e4e3f8c04.png)
 ## Main Functions of a System
 ### 1. Loading: to accept and store the object before sorting.
