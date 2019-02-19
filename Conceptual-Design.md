@@ -51,7 +51,7 @@
 |SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|-|
 |1|Sense color and shape of objects|Automatic sensing by programming|Control through touch screen|Commanding through voice recorder|using sensors|
-|2|Movement|Robotic Arm|Conveyor belt|Rotatable disc||
+|2|Movement|Robotic Arm|Conveyor belt|Rotatable disc|Pipe|
 |3|Notify|Light|Sound|Stop Sorting|LCD display|
 |4|Dispenser|Mechanical push|Gate|Slider|Compaerments|
 
