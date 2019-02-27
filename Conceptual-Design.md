@@ -45,7 +45,7 @@
 ## Functional Tree
 ![](https://user-images.githubusercontent.com/47131311/52987213-3f78f400-3420-11e9-84cf-c17201d58c67.png)
 ## Glass Box
-![](https://user-images.githubusercontent.com/47131311/52987563-97642a80-3421-11e9-9f6d-702abc6e986c.png)
+![](https://user-images.githubusercontent.com/47131311/53483576-c45eb000-3aa7-11e9-8329-ea9d72000dbb.png)
 
 ## Morphological Chart:
 |SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
