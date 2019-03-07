@@ -2,39 +2,39 @@
 ##  WEIGHTS ASSIGNED TO PRIORITISED OBJECTIVES :
 |Objectives|Weightage|
 |-|-|
-|Aesthetic| |
-|Portability| |
-|Sort| | 
-|Rugged| |
+|Aesthetic| 6|
+|Portability|5 |
+|Interactive| 3| 
+|Rugged|2|
 ## PUGH CHART :
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
-|Aesthetic| |
-|Portability| |
-|Sort| | 
-|Rugged| |
-|+ score|
-|- score|
-|Total|
+|Aesthetic|6|0|Datum|+|-|
+|Portability|5|-|Datum|-|+|
+|Interactive|3|+|Datum|++|0|
+|Rugged|2|-|Datum|0|+|
+|+ score||3|0|12|7|
+|- score||-7|0|-5|-6|
+|Total||-4|0|7|1|
 ## Justification of Pugh chart:
 |Design Idea No.|Objectives|Scores given|Justification|
 |-|-|-|-|
-|1|Aesthetic| |
-| |Portability| |
-| |Sort| | 
-| |Rugged| |
-|2|Aesthetic| |
-| |Portability| |
-| |Sort| | 
-| |Rugged| |
-|3|Aesthetic| |
-| |Portability| |
-| |Sort| | 
-| |Rugged| |
-|4|Aesthetic| |
-| |Portability| |
-| |Sort| | 
-| |Rugged| |
+|1|Aesthetic|0|
+| |Portability|-1|
+| |Interactive|1 | 
+| |Rugged|-1|
+|2|Aesthetic|0|
+| |Portability|0|
+| |Interactive|0| 
+| |Rugged|0|
+|3|Aesthetic|1|
+| |Portability|-1|
+| |Interactive|2| 
+| |Rugged|1|
+|4|Aesthetic|-1|
+| |Portability|1|
+| |Interactive|0| 
+| |Rugged|1|
 ## System Interaction Details Table
 |Subsystem 1| | | |
 |-|-|-|-|
