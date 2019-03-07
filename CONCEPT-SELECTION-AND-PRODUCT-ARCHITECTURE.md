@@ -35,6 +35,8 @@
 | |Portability|1|
 | |Interactive|0| 
 | |Rugged|1|
+## Identified Sub Systems list:
+|Sl.No
 ## System Interaction Details Table
 |Subsystem 1| | | |
 |-|-|-|-|
