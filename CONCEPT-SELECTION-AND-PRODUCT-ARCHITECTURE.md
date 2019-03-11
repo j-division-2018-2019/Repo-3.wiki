@@ -36,7 +36,10 @@
 | |Interactive|0|This is interactive but bit difficult|
 | |Rugged|1|This is less rugged since many conveyors are used|
 ## Identified Sub Systems list:
-|Sl.No
+|Sl.No|Sub system name|
+|-|-|
+|1.|color sensing|
+|2.|Size and shape separation|
 ## System Interaction Details Table
 |Subsystem 1| | | |
 |-|-|-|-|
