@@ -21,20 +21,20 @@
 |-|-|-|-|
 |1|Aesthetic|0|The looks of machine is unattractive|
 | |Portability|-1|The machine is not portable|
-| |Interactive|1 | 
-| |Rugged|-1|
+| |Interactive|1 | This is not interactive|
+| |Rugged|-1|This design is less rugged since many sophisticated parts are used|
 |2|Aesthetic|0|Datum|
 | |Portability|0|Datum|
 | |Interactive|0| Datum|
 | |Rugged|0|Datum|
 |3|Aesthetic|1|The looks of machine is attractive and non clumsy|
 | |Portability|-1|The machine is easily portable|
-| |Interactive|2| 
-| |Rugged|1|
+| |Interactive|2| This is more interactive than design 2|
+| |Rugged|1|This is more rugged and stable than design 2|
 |4|Aesthetic|-1|The looks of machine is comparatively attractive|
 | |Portability|1|The machine is portable but is bit difficult|
-| |Interactive|0| 
-| |Rugged|1|
+| |Interactive|0|This is interactive but bit difficult|
+| |Rugged|1|This is less rugged since many conveyors are used|
 ## Identified Sub Systems list:
 |Sl.No
 ## System Interaction Details Table
