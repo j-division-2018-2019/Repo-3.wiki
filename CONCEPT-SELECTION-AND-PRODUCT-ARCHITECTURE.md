@@ -19,20 +19,20 @@
 ## Justification of Pugh chart:
 |Design Idea No.|Objectives|Scores given|Justification|
 |-|-|-|-|
-|1|Aesthetic|0|
-| |Portability|-1|
+|1|Aesthetic|0|The looks of machine is unattractive|
+| |Portability|-1|The machine is not portable|
 | |Interactive|1 | 
 | |Rugged|-1|
-|2|Aesthetic|0|
-| |Portability|0|
-| |Interactive|0| 
-| |Rugged|0|
-|3|Aesthetic|1|
-| |Portability|-1|
+|2|Aesthetic|0|Datum|
+| |Portability|0|Datum|
+| |Interactive|0| Datum|
+| |Rugged|0|Datum|
+|3|Aesthetic|1|The looks of machine is attractive and non clumsy|
+| |Portability|-1|The machine is easily portable|
 | |Interactive|2| 
 | |Rugged|1|
-|4|Aesthetic|-1|
-| |Portability|1|
+|4|Aesthetic|-1|The looks of machine is comparatively attractive|
+| |Portability|1|The machine is portable but is bit difficult|
 | |Interactive|0| 
 | |Rugged|1|
 ## Identified Sub Systems list:
