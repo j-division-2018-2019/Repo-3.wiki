@@ -1,12 +1,13 @@
 # Bill of Materials (BOM)
 |**Sl.No**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication Process if needed**|
 |-|-|-|-|-|-|
-|1|Conveyor stand |Acrylic sheet |Tough,high strength(25cm*10cm*0.5cm) | 1|Cutting and bending|
-|2|Conveyor belt|Rubber sheet|55 cm long and 10 cm wide with rough surface|1|Stitching|
+|1|Conveyor stand |Acrylic sheet |Tough,high strength(25cm * 10cm * 0.5cm) | 1|Cutting and bending|
+|2|Conveyor belt|Rubber sheet|48 cm long and 10 cm wide with rough surface|1|Stitching|
 |3|DC geared motor|-|12V, 60rpm|2|-|
 |4|Micro controller|Arduino mega|AT2560|1|-|
 |5|RGB sensor|-|Which senses colors like red,green and blue|1|-|
 |6|Relay|-|Supplies required power to DC motor|1|-|
 |7|IR sensor|-|Which is used to determine the shape of the object|2|-|
-|8|Washer|Acrylic sheet|High strength|10|-|
-|9|Nuts and bolts|Iron|Tough,High Strength|10-15|-|
+|8|Washer|Acrylic sheet|High strength|10|Cutting|
+|9|Roller|Plastic|Which helps to move the conveyor belt|2|Cutting and bending|
+|10|Nuts and bolts|Iron|Tough,High Strength|10-15|-|
