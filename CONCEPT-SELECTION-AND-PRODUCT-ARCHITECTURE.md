@@ -38,8 +38,9 @@
 ## Identified Sub Systems list:
 |Sl.No|Sub system name|
 |-|-|
-|1.|color sensing|
-|2.|Size and shape separation|
+|1.|Loading unit|
+|2.|Controlling unit|
+|3.|Dispensing unit|
 ## System Interaction Details Table
 |Subsystem 1| | | |
 |-|-|-|-|
