@@ -41,6 +41,12 @@
 |1.|Loading unit|
 |2.|Controlling unit|
 |3.|Dispensing unit|
+
+|Sl.No|Sub system name|Name|
+|-|-|-|
+|1.|Loading unit|Latashree & Kushal|
+|2.|Controlling unit|Kartik|
+|3.|Dispensing unit|Manali|
 ## System Interaction Details Table
 |Subsystem 1| | | |
 |-|-|-|-|
