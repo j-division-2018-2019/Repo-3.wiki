@@ -43,36 +43,27 @@
 ## System Interaction Details Table
 |Subsystem 1| | | |
 |-|-|-|-|
-| |Subsystem 2|Subsystem 3|Subsystem 4|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+| |Subsystem 2|Subsystem 3|
+|Energy Interaction|1|1|
+|Data Interaction|0|0|
+|Material Interaction|1|1|
+|Spatial Interaction|1|0|
 ### Justification:
 
 |Subsystem 2| | | |
 |-|-|-|-|
-| |Subsystem 1|Subsystem 3|Subsystem 4|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+| |Subsystem 1|Subsystem 3|
+|Energy Interaction|1|1|
+|Data Interaction|0|1|
+|Material Interaction|1|1|
+|Spatial Interaction|1|1|
 ### Justification:
 
 |Subsystem 3| | | |
 |-|-|-|-|
-| |Subsystem 1|Subsystem 2|Subsystem 4|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
-### Justification:
-
-|Subsystem 4| | | |
-|-|-|-|-|
-| |Subsystem 1|Subsystem 2|Subsystem 3|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+| |Subsystem 1|Subsystem 2|
+|Energy Interaction|1|1|
+|Data Interaction|0|1|
+|Material Interaction|1|1|
+|Spatial Interaction|0|1|
 ### Justification:
