@@ -1,4 +1,5 @@
-# Bill of Materials (BOM)
+# Subsystem 2: Controlling unit
+##  Bill of Materials (BOM)
 |**Sl.No**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication Process if needed**|
 |-|-|-|-|-|-|
 |1|Conveyor stand |Acrylic sheet |Tough,high strength(25cm * 10cm * 0.5cm) | 1|Cutting and bending|
