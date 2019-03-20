@@ -7,3 +7,4 @@
 |3|DC geared motor|-|12V, 60rpm|2|-|
 |4|Rotational feeder|-||1|
 |4|Nuts and bolts|Iron|Tough,High Strength|10-15|-|
+|5|Jumpers wires|-|-|5|-|
