@@ -36,19 +36,19 @@
 |-|-|
 |1|Aesthetic|
 |2|Portability|
-|3|Sort|
+|3|Interactive|
 |4|Rugged|
 ## Pair-wise comparison chart
-|Goals|Aesthetic|Rugged|Sort|Portability|Score|
+|Goals|Aesthetic|Rugged|Interactive|Portability|Score|
 |-|-|-|-|-|-|
 |Aesthetic|*** |1 |0 |0 | 1|
 |Rugged|0 |***|0 |0 | 0|
-|Sort|1 |1 |*** |1 |3| 
+|Interactive|1 |1 |*** |1 |3| 
 |Portability|1 |1 |0 |***| 2|
 ## Prioritized Objective List
 |Sl.No|Objective|
 |-|-|
-|1|Sort|
+|1|Interactive|
 |2|Portability|
 |3|Aesthetic|
 |4|Rugged|
@@ -66,8 +66,8 @@
 |2|Machine should sort both colors and shape.|
 |3|Machine should give notification when machine stops sorting.|
 ## Problem definition version 1.1
-Design a sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature.
+Design an interactive sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature.
 ## Problem Definition version 1.2
-Design a sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum two colors and two shapes and weight of the machine should not exceed 3 kg.The minimum weight of the object to be sorted should be 50-60 grams.
+Design an interactive sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum two colors and two shapes and weight of the machine should not exceed 3 kg.The minimum weight of the object to be sorted should be 50-60 grams.
 ## Problem definition version 1.3
-Design a sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum two colors and two shapes and weight of the machine should not exceed 3 kg.The minimum weight of the object to be sorted should be 50-60 grams. The sorting machine should sort 30 erasers per minute and should sort both colors and shape. The machine should give notification when sorting has finished.
+Design an interactive sorting machine which is portable to use. It should be aesthetic and machine should be rugged in nature. The cost of the sorting machine should not exceed Rs.4,000. It should sort minimum two colors and two shapes and weight of the machine should not exceed 3 kg.The minimum weight of the object to be sorted should be 50-60 grams. The sorting machine should sort 30 erasers per minute and should sort both colors and shape. The machine should give notification when sorting has finished.
