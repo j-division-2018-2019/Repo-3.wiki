@@ -7,6 +7,7 @@
 ## 3D model
 
 ## Working model
+![](https://user-images.githubusercontent.com/47131311/57314566-86b57d80-710f-11e9-8320-df25757e2b49.jpg)
 # Subsystem 2: Controlling unit
 ##  Bill of Materials (BOM)
 |**Sl.No**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication Process if needed**|
