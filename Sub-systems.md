@@ -19,6 +19,9 @@
 ## 3D Model
 ![](https://user-images.githubusercontent.com/47131311/57312773-da25cc80-710b-11e9-92b3-499666252ede.png)
 
+## Working Model
+![](https://user-images.githubusercontent.com/47131311/57313724-ce3b0a00-710d-11e9-8516-54e1a54d20ea.jpg)
+
 # Subsystem 3: Dispensing Unit
 ## Bill Of Material
 
