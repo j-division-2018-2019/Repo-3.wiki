@@ -13,7 +13,6 @@
 ##  Main Functions of a System
 
  **1. Loading:** to accept and store the object before sorting.
-
  **2. Controlling unit:** the process of sensing and sorting of color and shape controlled by power.
 
  **3.Despensing unit:**  which dispense and stores the stored objects(erasers).
@@ -55,4 +54,6 @@
 |3|Notify|Light|Sound|Stop Sorting|LCD display|
 |4|Dispenser|Mechanical push|Gate|Slider|Compaerments|
 
-#
+![WhatsApp Image 2019-05-07 at 7 36 43 PM](https://user-images.githubusercontent.com/47112805/57313551-7d2b1600-710d-11e9-8321-ffa672c7b5ce.jpeg)
+
+
