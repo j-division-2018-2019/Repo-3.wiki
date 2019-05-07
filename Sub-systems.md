@@ -5,7 +5,7 @@
 |1|Box |Foam sheet |Tough,high strength (40*40)cm| 1|Cutting and sticking|
 |2|servo motor|-|5V|1|-|
 ## 3D model
-
+![](https://user-images.githubusercontent.com/47131311/57314792-f3c91300-710f-11e9-9241-ba079ae68ba1.png)
 ## Working model
 ![](https://user-images.githubusercontent.com/47131311/57314566-86b57d80-710f-11e9-8320-df25757e2b49.jpg)
 # Subsystem 2: Controlling unit
