@@ -48,10 +48,15 @@
 |2.|Controlling unit|Kartik|
 |3.|Dispensing unit|Manali|
 ## System Interaction Details Table
-###   Material interaction:   solids,liquids and gases that flow from one subsystem to next.
-###  Energy interaction: energies that must be transmitted or shielded between sub systems.
-### Data interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one system to next.
-### Spatial interaction: Geometrical dimensions,degree or freedom,tolerances and constraints that must be maintained between the subsystems.
+  **Material interaction:** solids,liquids and gases that flow from one subsystem to next.
+
+  **Energy interaction:** energies that must be transmitted or shielded between sub systems.
+
+  **Data interaction:** Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one system to next.
+
+  **Spatial interaction:** Geometrical dimensions,degree or freedom,tolerances and constraints that must be maintained 
+  between the subsystems.
+
 |Subsystem 1| | | |
 |-|-|-|-|
 | |Subsystem 2|Subsystem 3|
@@ -59,7 +64,8 @@
 |Data Interaction|0|0|
 |Material Interaction|1|1|
 |Spatial Interaction|1|0|
-### Justification:
+
+**Justification:** The current is passed from subsystem 1 to 2 and both for moving the conveyar belt and servo-motor.The data will be fed to the sensor by arduino of sensing the color,size and  movement of servo motor. The object to be sorted will be passed from subsystem 1 to 2. The object move from subsystem 1 to 3 which are spatially connected via 2.
 
 |Subsystem 2| | | |
 |-|-|-|-|
@@ -68,7 +74,8 @@
 |Data Interaction|0|1|
 |Material Interaction|1|1|
 |Spatial Interaction|1|1|
-### Justification:
+
+**Justification:** The energy is consumed in moving the conveyer belt which came from source.the sensed color and size is passed from subsystem 2 to 1.the product is passed from subsystem 2 to 3.
 
 |Subsystem 3| | | |
 |-|-|-|-|
@@ -77,4 +84,5 @@
 |Data Interaction|0|1|
 |Material Interaction|1|1|
 |Spatial Interaction|0|1|
-### Justification:
+
+**Justification:** There is a interaction energy between subsystem 1 and 3 .The product is transferred from system 2 to 3 so there is interaction of material between these subsystems.The object is moved from subsystem 1 to 3 which are spatially connected via 2. 
