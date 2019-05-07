@@ -14,3 +14,4 @@
 |10|Nuts and bolts|Iron|Tough,High Strength|10-15|-|
 
 ## Flow Chart
+![](https://user-images.githubusercontent.com/47131311/57312245-ca59b880-710a-11e9-8e1b-3c49d8566206.png)
