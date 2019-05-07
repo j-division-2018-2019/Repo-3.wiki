@@ -1,4 +1,12 @@
 # Subsystem 1: Loading Unit
+##  Bill of Materials (BOM)
+|**Sl.No**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication Process if needed**|
+|-|-|-|-|-|-|
+|1|Box |Foam sheet |Tough,high strength (40*40)cm| 1|Cutting and sticking|
+|2|servo motor|-|5V|1|-|
+## 3D model
+
+## Working model
 # Subsystem 2: Controlling unit
 ##  Bill of Materials (BOM)
 |**Sl.No**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication Process if needed**|
