@@ -1,3 +1,4 @@
+# Subsystem 1: Loading Unit
 # Subsystem 2: Controlling unit
 ##  Bill of Materials (BOM)
 |**Sl.No**|**Part Name**|**Material with which the part is made up of**|**Description about part**|**Quantity required**|**Fabrication Process if needed**|
@@ -27,3 +28,6 @@
 
 ## 3D model
 ![](https://user-images.githubusercontent.com/47131311/57313182-aa2af900-710c-11e9-83da-8fb5fac900a3.png)
+
+## Working Model
+![](https://user-images.githubusercontent.com/47131311/57313991-61743f80-710e-11e9-8027-15611abff70c.jpg)
