@@ -15,3 +15,6 @@
 
 ## Flow Chart
 ![](https://user-images.githubusercontent.com/47131311/57312245-ca59b880-710a-11e9-8e1b-3c49d8566206.png)
+
+## 3D Model
+![](https://user-images.githubusercontent.com/47131311/57312773-da25cc80-710b-11e9-92b3-499666252ede.png)
