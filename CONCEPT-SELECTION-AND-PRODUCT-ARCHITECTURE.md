@@ -48,6 +48,10 @@
 |2.|Controlling unit|Kartik|
 |3.|Dispensing unit|Manali|
 ## System Interaction Details Table
+###   Material interaction:   solids,liquids and gases that flow from one subsystem to next.
+###  Energy interaction: energies that must be transmitted or shielded between sub systems.
+### Data interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one system to next.
+### Spatial interaction: Geometrical dimensions,degree or freedom,tolerances and constraints that must be maintained between the subsystems.
 |Subsystem 1| | | |
 |-|-|-|-|
 | |Subsystem 2|Subsystem 3|
