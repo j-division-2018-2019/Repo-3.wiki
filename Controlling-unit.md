@@ -12,3 +12,5 @@
 |8|Washer|Acrylic sheet|High strength|10|Cutting|
 |9|Roller|Plastic|Which helps to move the conveyor belt|2|Cutting and bending|
 |10|Nuts and bolts|Iron|Tough,High Strength|10-15|-|
+
+## Flow Chart
